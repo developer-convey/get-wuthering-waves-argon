@@ -199,6 +199,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Wuthering Waves · Updated 2026-12-17 · Shared under the MIT License*
+*Wuthering Waves · Updated 2026-12-18 · Shared under the MIT License*
 
-<!-- updated 2026-12-17 -->
+<!-- updated 2026-12-18 -->
